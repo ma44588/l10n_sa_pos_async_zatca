@@ -1,0 +1,358 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_sa_pos_async_zatca
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.actions.server,name:l10n_sa_pos_async_zatca.ir_cron_l10n_sa_async_report_ir_actions_server
+msgid "ZATCA: report locally signed POS simplified invoices"
+msgstr "هيئة الزكاة: إبلاغ الفواتير المبسطة لنقاط البيع الموقعة محلياً"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_state
+msgid "ZATCA background reporting state"
+msgstr "حالة الإبلاغ في الخلفية لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields.selection,name:l10n_sa_pos_async_zatca.selection__account_move__l10n_sa_async_state__signed
+msgid "Signed locally, pending reporting"
+msgstr "موقعة محلياً، بانتظار الإبلاغ"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields.selection,name:l10n_sa_pos_async_zatca.selection__account_move__l10n_sa_async_state__reported
+msgid "Reported to ZATCA"
+msgstr "تم الإبلاغ لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields.selection,name:l10n_sa_pos_async_zatca.selection__account_move__l10n_sa_async_state__rejected
+msgid "Rejected by ZATCA"
+msgstr "مرفوضة من هيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_invoice_hash
+msgid "ZATCA signed invoice hash"
+msgstr "تجزئة الفاتورة الموقعة لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_invoice_hash
+msgid "Hash of the signed XML, used as the Previous Invoice Hash (PIH) of the next invoice of the journal."
+msgstr "تجزئة ملف XML الموقع، وتُستخدم كتجزئة الفاتورة السابقة (PIH) للفاتورة التالية في دفتر اليومية."
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_qr
+msgid "ZATCA QR from the signed XML"
+msgstr "رمز QR لهيئة الزكاة من ملف XML الموقع"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_xml_sha256
+msgid "SHA-256 of the stored signed XML"
+msgstr "بصمة SHA-256 لملف XML الموقع المحفوظ"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_signed_at
+msgid "ZATCA signed at"
+msgstr "تاريخ التوقيع لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_reported_at
+msgid "ZATCA reported at"
+msgstr "تاريخ الإبلاغ لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_last_attempt
+msgid "ZATCA last reporting attempt"
+msgstr "آخر محاولة إبلاغ لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_next_attempt
+msgid "ZATCA next reporting attempt"
+msgstr "محاولة الإبلاغ التالية لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_attempts
+msgid "ZATCA reporting attempts"
+msgstr "عدد محاولات الإبلاغ لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_last_status
+msgid "ZATCA last reporting outcome"
+msgstr "نتيجة آخر إبلاغ لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_deadline_alerted
+msgid "ZATCA deadline alert sent"
+msgstr "تم إرسال تنبيه مهلة هيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_halt_reason
+msgid "ZATCA background reporting paused"
+msgstr "الإبلاغ في الخلفية لهيئة الزكاة متوقف مؤقتاً"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_halt_reason
+msgid "Set when ZATCA refuses this journal's credentials. Background reporting of the journal waits until the PCSID is fixed and Resume is pressed."
+msgstr "يُعيَّن عندما ترفض هيئة الزكاة بيانات اعتماد دفتر اليومية هذا. يتوقف الإبلاغ في الخلفية لهذا الدفتر حتى يتم إصلاح شهادة PCSID والضغط على استئناف."
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_last_success
+msgid "Last successful ZATCA report"
+msgstr "آخر إبلاغ ناجح لهيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_last_success
+msgid "Most recent time a locally signed POS invoice of this journal was reported to ZATCA."
+msgstr "آخر وقت تم فيه إبلاغ هيئة الزكاة بفاتورة نقطة بيع موقعة محلياً من هذا الدفتر."
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_pending_count
+msgid "Invoices waiting to be reported"
+msgstr "فواتير بانتظار الإبلاغ"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_pending_count
+msgid "Locally signed POS invoices of this journal not yet reported to ZATCA."
+msgstr "فواتير نقاط البيع الموقعة محلياً في هذا الدفتر والتي لم يتم إبلاغ هيئة الزكاة بها بعد."
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_enabled
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.res_config_settings_view_form
+msgid "Report POS simplified invoices in the background"
+msgstr "إبلاغ الفواتير المبسطة لنقاط البيع في الخلفية"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_enabled
+msgid "POS simplified (B2C) invoices are signed locally and the receipt prints at once; a scheduled action reports them to ZATCA within minutes. Standard (B2B) invoices are still cleared before the receipt prints."
+msgstr "تُوقَّع الفواتير المبسطة (B2C) لنقاط البيع محلياً ويُطبع الإيصال فوراً؛ ويقوم إجراء مجدول بإبلاغ هيئة الزكاة بها خلال دقائق. أما الفواتير الضريبية القياسية (B2B) فما زالت تُعتمد قبل طباعة الإيصال."
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_timeout
+msgid "ZATCA request timeout (seconds)"
+msgstr "مهلة طلبات هيئة الزكاة (بالثواني)"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_timeout
+msgid "Maximum wait for an answer from ZATCA, for clearance and for background reporting (3 to 120)."
+msgstr "أقصى مدة انتظار لرد هيئة الزكاة، للاعتماد وللإبلاغ في الخلفية (من 3 إلى 120)."
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_activation
+msgid "Background reporting active since"
+msgstr "الإبلاغ في الخلفية مفعّل منذ"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_activation
+msgid "Only invoices created and confirmed after this moment are reported in the background."
+msgstr "يتم الإبلاغ في الخلفية فقط عن الفواتير التي أُنشئت وأُكِّدت بعد هذا الوقت."
+
+#. module: l10n_sa_pos_async_zatca
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.res_config_settings_view_form
+msgid "Sign POS simplified (B2C) invoices locally so the receipt prints at once; report them to ZATCA from a scheduled action. Standard (B2B) invoices are still cleared before printing."
+msgstr "توقيع الفواتير المبسطة (B2C) لنقاط البيع محلياً ليُطبع الإيصال فوراً، وإبلاغ هيئة الزكاة بها عبر إجراء مجدول. أما الفواتير القياسية (B2B) فما زالت تُعتمد قبل الطباعة."
+
+#. module: l10n_sa_pos_async_zatca
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.res_config_settings_view_form
+msgid "Credentials in use"
+msgstr "بيانات الاعتماد المستخدمة"
+
+#. module: l10n_sa_pos_async_zatca
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.view_account_journal_form
+msgid "Background reporting (POS simplified invoices)"
+msgstr "الإبلاغ في الخلفية (الفواتير المبسطة لنقاط البيع)"
+
+#. module: l10n_sa_pos_async_zatca
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.view_account_journal_form
+msgid "Resume"
+msgstr "استئناف"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "The signed XML has no QR code."
+msgstr "ملف XML الموقع لا يحتوي على رمز QR."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "This invoice was rejected by ZATCA and cannot be sent again. Correct it with a credit note."
+msgstr "رفضت هيئة الزكاة هذه الفاتورة ولا يمكن إرسالها مرة أخرى. قم بتصحيحها بإشعار دائن."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Queued: this invoice will be reported to ZATCA in the background."
+msgstr "في قائمة الانتظار: سيتم إبلاغ هيئة الزكاة بهذه الفاتورة في الخلفية."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Invoice Successfully Submitted to ZATCA"
+msgstr "تم إرسال الفاتورة بنجاح إلى هيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Invoice was Accepted by ZATCA (with Warnings)"
+msgstr "قبلت هيئة الزكاة الفاتورة (مع تحذيرات)"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "The invoice was accepted by ZATCA, but returned warnings. Please, check the response below:"
+msgstr "قبلت هيئة الزكاة الفاتورة لكنها أعادت تحذيرات. يرجى مراجعة الرد أدناه:"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Warning: Invoice was already successfully reported to ZATCA"
+msgstr "تحذير: تم إبلاغ هيئة الزكاة بهذه الفاتورة بنجاح من قبل"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "This invoice was already successfully reported to ZATCA. Please, check the response below:"
+msgstr "تم إبلاغ هيئة الزكاة بهذه الفاتورة بنجاح من قبل. يرجى مراجعة الرد أدناه:"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Invoice was rejected by ZATCA"
+msgstr "رفضت هيئة الزكاة الفاتورة"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "The invoice was rejected by ZATCA. Please, check the response below:"
+msgstr "رفضت هيئة الزكاة الفاتورة. يرجى مراجعة الرد أدناه:"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+#, python-format
+msgid "Background reporting to ZATCA failed with an unexpected error; it will be retried automatically at %s."
+msgstr "فشل الإبلاغ في الخلفية لهيئة الزكاة بسبب خطأ غير متوقع؛ ستتم إعادة المحاولة تلقائياً في %s."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+#, python-format
+msgid "Background reporting to ZATCA failed %(attempts)s times with an unexpected error. Press Retry once the cause is fixed."
+msgstr "فشل الإبلاغ في الخلفية لهيئة الزكاة %(attempts)s مرات بسبب خطأ غير متوقع. اضغط إعادة المحاولة بعد إصلاح السبب."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+#, python-format
+msgid "This simplified invoice has not been reported to ZATCA %s hours after issue; ZATCA requires reporting within 24 hours."
+msgstr "لم يتم إبلاغ هيئة الزكاة بهذه الفاتورة المبسطة بعد مرور %s ساعة على إصدارها؛ وتشترط الهيئة الإبلاغ خلال 24 ساعة."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Report this invoice to ZATCA"
+msgstr "إبلاغ هيئة الزكاة بهذه الفاتورة"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "timeout"
+msgstr "انتهاء المهلة"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "network error"
+msgstr "خطأ في الشبكة"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "server error"
+msgstr "خطأ في الخادم"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "unreadable response"
+msgstr "رد غير مقروء"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+#, python-format
+msgid "ZATCA could not be reached (%(reason)s) after %(attempts)s attempts. Press Retry to try again."
+msgstr "تعذر الوصول إلى هيئة الزكاة (%(reason)s) بعد %(attempts)s محاولات. اضغط إعادة المحاولة للمحاولة مرة أخرى."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+#, python-format
+msgid "ZATCA could not be reached (%(reason)s); retried automatically at %(when)s (attempt %(attempt)s of %(max)s)."
+msgstr "تعذر الوصول إلى هيئة الزكاة (%(reason)s)؛ ستتم إعادة المحاولة تلقائياً في %(when)s (المحاولة %(attempt)s من %(max)s)."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "The signed XML of this invoice is missing or altered; it is not re-signed. Contact support."
+msgstr "ملف XML الموقع لهذه الفاتورة مفقود أو معدَّل؛ ولن تتم إعادة توقيعه. تواصل مع الدعم الفني."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+#, python-format
+msgid "ZATCA refused the credentials of journal %s; fix the PCSID then press Retry."
+msgstr "رفضت هيئة الزكاة بيانات اعتماد دفتر اليومية %s؛ قم بإصلاح شهادة PCSID ثم اضغط إعادة المحاولة."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+#, python-format
+msgid "ZATCA refused the request (HTTP %s). It is not retried automatically; check the invoice and press Retry."
+msgstr "رفضت هيئة الزكاة الطلب (HTTP %s). لن تتم إعادة المحاولة تلقائياً؛ راجع الفاتورة ثم اضغط إعادة المحاولة."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_document.py:0
+#, python-format
+msgid "ZATCA refused the credentials of this journal while reporting %(invoice)s. Background reporting is paused for this journal: fix or renew the PCSID, then press Resume."
+msgstr "رفضت هيئة الزكاة بيانات اعتماد هذا الدفتر أثناء الإبلاغ عن %(invoice)s. تم إيقاف الإبلاغ في الخلفية لهذا الدفتر مؤقتاً: قم بإصلاح شهادة PCSID أو تجديدها، ثم اضغط استئناف."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+#, python-format
+msgid "ZATCA did not answer within %s seconds. The invoice is saved and will be sent again automatically; reprint the receipt once it is cleared."
+msgstr "لم ترد هيئة الزكاة خلال %s ثانية. تم حفظ الفاتورة وسيتم إرسالها مرة أخرى تلقائياً؛ أعد طباعة الإيصال بعد اعتمادها."
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+#, python-format
+msgid "Server returned an unexpected error: %(error)s"
+msgstr "أعاد الخادم خطأً غير متوقع: %(error)s"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+msgid "Clearance and reporting seem to have been mixed up. "
+msgstr "يبدو أن هناك خلطاً بين الاعتماد والإبلاغ. "
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+msgid "JSON response from ZATCA could not be decoded"
+msgstr "تعذر فك ترميز رد JSON من هيئة الزكاة"
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+msgid "Invoice submission to ZATCA returned errors"
+msgstr "أعاد إرسال الفاتورة إلى هيئة الزكاة أخطاء"

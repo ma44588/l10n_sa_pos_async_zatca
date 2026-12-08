@@ -1,0 +1,357 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_sa_pos_async_zatca
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.actions.server,name:l10n_sa_pos_async_zatca.ir_cron_l10n_sa_async_report_ir_actions_server
+msgid "ZATCA: report locally signed POS simplified invoices"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_state
+msgid "ZATCA background reporting state"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields.selection,name:l10n_sa_pos_async_zatca.selection__account_move__l10n_sa_async_state__signed
+msgid "Signed locally, pending reporting"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields.selection,name:l10n_sa_pos_async_zatca.selection__account_move__l10n_sa_async_state__reported
+msgid "Reported to ZATCA"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields.selection,name:l10n_sa_pos_async_zatca.selection__account_move__l10n_sa_async_state__rejected
+msgid "Rejected by ZATCA"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_invoice_hash
+msgid "ZATCA signed invoice hash"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_invoice_hash
+msgid "Hash of the signed XML, used as the Previous Invoice Hash (PIH) of the next invoice of the journal."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_qr
+msgid "ZATCA QR from the signed XML"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_xml_sha256
+msgid "SHA-256 of the stored signed XML"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_signed_at
+msgid "ZATCA signed at"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_reported_at
+msgid "ZATCA reported at"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_last_attempt
+msgid "ZATCA last reporting attempt"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_next_attempt
+msgid "ZATCA next reporting attempt"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_attempts
+msgid "ZATCA reporting attempts"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_last_status
+msgid "ZATCA last reporting outcome"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_move__l10n_sa_async_deadline_alerted
+msgid "ZATCA deadline alert sent"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_halt_reason
+msgid "ZATCA background reporting paused"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_halt_reason
+msgid "Set when ZATCA refuses this journal's credentials. Background reporting of the journal waits until the PCSID is fixed and Resume is pressed."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_last_success
+msgid "Last successful ZATCA report"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_last_success
+msgid "Most recent time a locally signed POS invoice of this journal was reported to ZATCA."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_pending_count
+msgid "Invoices waiting to be reported"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_account_journal__l10n_sa_async_pending_count
+msgid "Locally signed POS invoices of this journal not yet reported to ZATCA."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_enabled
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.res_config_settings_view_form
+msgid "Report POS simplified invoices in the background"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_enabled
+msgid "POS simplified (B2C) invoices are signed locally and the receipt prints at once; a scheduled action reports them to ZATCA within minutes. Standard (B2B) invoices are still cleared before the receipt prints."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_timeout
+msgid "ZATCA request timeout (seconds)"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_timeout
+msgid "Maximum wait for an answer from ZATCA, for clearance and for background reporting (3 to 120)."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,field_description:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_activation
+msgid "Background reporting active since"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model:ir.model.fields,help:l10n_sa_pos_async_zatca.field_res_config_settings__l10n_sa_async_activation
+msgid "Only invoices created and confirmed after this moment are reported in the background."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.res_config_settings_view_form
+msgid "Sign POS simplified (B2C) invoices locally so the receipt prints at once; report them to ZATCA from a scheduled action. Standard (B2B) invoices are still cleared before printing."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.res_config_settings_view_form
+msgid "Credentials in use"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.view_account_journal_form
+msgid "Background reporting (POS simplified invoices)"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#: model_terms:ir.ui.view,arch_db:l10n_sa_pos_async_zatca.view_account_journal_form
+msgid "Resume"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "The signed XML has no QR code."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "This invoice was rejected by ZATCA and cannot be sent again. Correct it with a credit note."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Queued: this invoice will be reported to ZATCA in the background."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Invoice Successfully Submitted to ZATCA"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Invoice was Accepted by ZATCA (with Warnings)"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "The invoice was accepted by ZATCA, but returned warnings. Please, check the response below:"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Warning: Invoice was already successfully reported to ZATCA"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "This invoice was already successfully reported to ZATCA. Please, check the response below:"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Invoice was rejected by ZATCA"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "The invoice was rejected by ZATCA. Please, check the response below:"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+#, python-format
+msgid "Background reporting to ZATCA failed with an unexpected error; it will be retried automatically at %s."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+#, python-format
+msgid "Background reporting to ZATCA failed %(attempts)s times with an unexpected error. Press Retry once the cause is fixed."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+#, python-format
+msgid "This simplified invoice has not been reported to ZATCA %s hours after issue; ZATCA requires reporting within 24 hours."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_move.py:0
+msgid "Report this invoice to ZATCA"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "timeout"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "network error"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "server error"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "unreadable response"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+#, python-format
+msgid "ZATCA could not be reached (%(reason)s) after %(attempts)s attempts. Press Retry to try again."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+#, python-format
+msgid "ZATCA could not be reached (%(reason)s); retried automatically at %(when)s (attempt %(attempt)s of %(max)s)."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+msgid "The signed XML of this invoice is missing or altered; it is not re-signed. Contact support."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+#, python-format
+msgid "ZATCA refused the credentials of journal %s; fix the PCSID then press Retry."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_format.py:0
+#, python-format
+msgid "ZATCA refused the request (HTTP %s). It is not retried automatically; check the invoice and press Retry."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_edi_document.py:0
+#, python-format
+msgid "ZATCA refused the credentials of this journal while reporting %(invoice)s. Background reporting is paused for this journal: fix or renew the PCSID, then press Resume."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+#, python-format
+msgid "ZATCA did not answer within %s seconds. The invoice is saved and will be sent again automatically; reprint the receipt once it is cleared."
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+#, python-format
+msgid "Server returned an unexpected error: %(error)s"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+msgid "Clearance and reporting seem to have been mixed up. "
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+msgid "JSON response from ZATCA could not be decoded"
+msgstr ""
+
+#. module: l10n_sa_pos_async_zatca
+#. odoo-python
+#: code:addons/l10n_sa_pos_async_zatca/models/account_journal.py:0
+msgid "Invoice submission to ZATCA returned errors"
+msgstr ""

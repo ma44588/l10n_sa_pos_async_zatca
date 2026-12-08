@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.l10n_sa_pos_async_zatca</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="l10n_sa_edi.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='zatca_einvoicing_setting_container']" position="inside">
+                <setting id="l10n_sa_async_reporting_setting"
+                         string="Report POS simplified invoices in the background"
+                         help="Sign POS simplified (B2C) invoices locally so the receipt prints at once; report them to ZATCA from a scheduled action. Standard (B2B) invoices are still cleared before printing.">
+                    <field name="l10n_sa_async_enabled"/>
+                    <div class="content-group">
+                        <div class="row mt8">
+                            <label for="l10n_sa_api_mode" string="Credentials in use" class="col-3 o_light_label"/>
+                            <field name="l10n_sa_api_mode" readonly="1"/>
+                        </div>
+                        <div class="row mt8">
+                            <label for="l10n_sa_async_timeout" class="col-3 o_light_label"/>
+                            <field name="l10n_sa_async_timeout"/>
+                        </div>
+                        <div class="row mt8" invisible="not l10n_sa_async_activation">
+                            <label for="l10n_sa_async_activation" class="col-3 o_light_label"/>
+                            <field name="l10n_sa_async_activation"/>
+                        </div>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

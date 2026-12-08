@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Ships disabled: enable it by hand from the Accounting settings after staging validation. -->
+        <record id="param_enabled" model="ir.config_parameter">
+            <field name="key">l10n_sa_pos_async_zatca.enabled</field>
+            <field name="value">False</field>
+        </record>
+        <!-- Seconds, for every ZATCA call (B2B clearance and background reporting). -->
+        <record id="param_timeout" model="ir.config_parameter">
+            <field name="key">l10n_sa_pos_async_zatca.timeout</field>
+            <field name="value">15</field>
+        </record>
+        <!-- Retryable attempts (timeout, network, 5xx) before the document gets a blocking error. -->
+        <record id="param_max_attempts" model="ir.config_parameter">
+            <field name="key">l10n_sa_pos_async_zatca.max_attempts</field>
+            <field name="value">20</field>
+        </record>
+        <!-- Invoices reported per cron run. -->
+        <record id="param_batch_size" model="ir.config_parameter">
+            <field name="key">l10n_sa_pos_async_zatca.batch_size</field>
+            <field name="value">200</field>
+        </record>
+        <!-- Alert when a signed invoice is still unreported this many hours after issue. -->
+        <record id="param_deadline_alert_hours" model="ir.config_parameter">
+            <field name="key">l10n_sa_pos_async_zatca.deadline_alert_hours</field>
+            <field name="value">20</field>
+        </record>
+    </data>
+</odoo>
